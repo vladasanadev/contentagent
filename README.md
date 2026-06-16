@@ -5,11 +5,8 @@ This is a first-pass Telegram bot for a Bangkok-based tech creator workflow.
 What it does:
 - Sends a daily digest at `09:00 Asia/Bangkok`
 - Checks these Instagram accounts:
-  - `@galinie_codes`
-  - `@mikheleva`
-  - `@nastyabeggin`
-  - `@nataindata`
-  - `@alinapak.me` weekly
+  - 4 daily creator accounts
+  - 1 weekly creator account
 - Reports whether each account posted a new reel today
 - Falls back to the most engaging recent video if nothing new posted
 - Adds one extra daily trend suggestion from tech headlines
